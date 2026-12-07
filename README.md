@@ -4,12 +4,13 @@ Programa gratuito para Windows 10 e 11 que deixa o computador mais rápido e seg
 
 ## ⬇️ Baixar
 
-**[Baixar o SL Info (SLInfo.exe)](https://github.com/saldesigner/slinfo-otimizador/releases/latest/download/SLInfo.exe)**
+- **[Instalador do Windows (SLInfo-Setup.msi)](https://github.com/saldesigner/slinfo-otimizador/releases/latest/download/SLInfo-Setup.msi)**: recomendado
+- **[Versão única (SLInfo.exe)](https://github.com/saldesigner/slinfo-otimizador/releases/latest/download/SLInfo.exe)**: permite instalar ou apenas executar
 
-Ao abrir, escolha **Instalar** ou **Apenas executar**. O Windows pede permissão de administrador, necessária para as limpezas e correções.
+O Windows pede permissão de administrador, necessária para as limpezas e correções.
 
 ## 🔒 Privacidade (LGPD)
-O SL Info não coleta, não envia e não copia seus dados pessoais nem seus arquivos. Tudo fica no seu computador.
+O SL Info não coleta, não envia e não copia seus dados pessoais nem seus arquivos. Tudo fica no seu computador e é apagado ao desinstalar.
 
 ## 💬 Suporte técnico e Helpdesk
 **SL Info** – WhatsApp **(98) 98517-4931** · [Falar no WhatsApp](https://wa.me/5598985174931)
